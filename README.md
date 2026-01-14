@@ -21,7 +21,7 @@ This project accompanies the paper *[A Rule-Based Label Harmonization Framework 
 **Rule-based-Labeling-with-Zeek/** 
 - **rules/**
   - **zeek_labeling_script.zeek** — *Zeek script for applying labeling rules to traffic*  
-  - **example_rules.zeek** — *Example rule definitions used in relabeling*  
+  - **rules.txt** — *Rules created and used in the proof of concept described in the paper*  
   - **README.md** — *Documentation on rule logic and configuration*  
 - **LICENSE**  
 - **README.md**  
